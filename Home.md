@@ -10,3 +10,4 @@ Welcome to the ReduxStyleChromeFxUI wiki!
 3.web端的调试问题，但是在框架中使用**mock**来绕道解决此问题，使得web开发不绝对依赖C#端的Controller的Api的完成；
 4.应用程序的打包大小等于chrome cef的内核大小 + 引用项目dll + web资源包大小，基本上在230M以上。但是引用了DevExpress等架构库，带来的麻烦不必这个小，而且会有很多dll依赖、性能、发布问题。
 ## Demo shot
+![example1.png](https://github.com/jiahengaa/ReduxStyleChromeFxUI/blob/master/DemoShot/example1.png)
